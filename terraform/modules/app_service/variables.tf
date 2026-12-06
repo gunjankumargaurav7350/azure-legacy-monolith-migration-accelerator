@@ -14,13 +14,13 @@ variable "service_plan_name" {
 }
 
 variable "os_type" {
-  type        = string
-  default     = "Linux"
+  type    = string
+  default = "Linux"
 }
 
 variable "sku_name" {
-  type        = string
-  default     = "P2v3"
+  type    = string
+  default = "P2v3"
 }
 
 variable "app_name" {
@@ -29,16 +29,16 @@ variable "app_name" {
 }
 
 variable "always_on" {
-  type        = bool
-  default     = true
+  type    = bool
+  default = true
 }
 
 variable "dotnet_version" {
-  type        = string
-  default     = "8.0"
+  type    = string
+  default = "8.0"
 }
 
 variable "tags" {
-  type        = map(string)
-  default     = {}
+  type    = map(string)
+  default = {}
 }
